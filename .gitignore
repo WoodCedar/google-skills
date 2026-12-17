@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+token.json
+*.log
+__pycache__/
+.venv/
+.gemini/
+.agents/
+.DS_Store
+Thumbs.db
